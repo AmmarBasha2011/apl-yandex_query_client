@@ -1,0 +1,20 @@
+{
+  "name": "yandex_query_client",
+  "package": "yandex-query-client",
+  "version": "1.0.0",
+  "title": "مكتبة yandex_query_client — مكتبة yandex_query_client للغة APL للغة APL",
+  "description": "مكتبة yandex_query_client للغة APL. كلمات عربية للغة APL تلف حزمة yandex_query_client.",
+  "entry": "yandex_query_client_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "yandex-query-client"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "yandex_query_client"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-yandex_query_client"
+}
